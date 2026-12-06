@@ -1,0 +1,14 @@
+{
+  "version": "V25",
+  "base": "V23",
+  "restored_assets": {
+    "page_banners": "V17",
+    "history_banner": "V18",
+    "profile_photo": "V17 photo profile package",
+    "logo": "V23"
+  },
+  "hosting": {
+    "github_pages": "root index.html and relative assets",
+    "google_sites": "embed published GitHub Pages URL"
+  }
+}
